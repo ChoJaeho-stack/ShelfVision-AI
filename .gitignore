@@ -1,0 +1,7 @@
+*
+!.gitignore
+!README.md
+!DESIGN.md
+!LICENSE-NOTES.md
+!geometry.py
+!test_geometry.py
